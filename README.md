@@ -9,11 +9,12 @@
 
 <br/>
 
-<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:tusharvarshney620@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/tushar-varshney1/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/-Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://twitter.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="https://YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/-Resume-16a34a?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
+<a href="https://github.com/bytemetushar/YOUR-REPOSITORY/raw/refs/heads/main/assets/Tushar-Varshney-Resume.pdf" download="Tushar-Varshney-Resume.pdf">
+  <img src="https://img.shields.io/badge/Download-Resume-blue?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume"/>
+</a>
 
 <br/><br/>
 
@@ -41,9 +42,9 @@ export const tushar = {
   name: "Tushar",
   role: "Full Stack Developer",
   location: "Moradabad, India 🇮🇳",
-  focus: ["Web Apps", "APIs", "Clean Architecture"],
-  currentlyBuilding: "YOUR CURRENT PROJECT",
-  currentlyLearning: ["System Design", "TypeScript", "Cloud"],
+  focus: ["Web Apps", "APIs", "Clean Architecture", "AI Integration"],
+  currentlyBuilding: "A Personal Customized Full contrable Ai Assistant",
+  currentlyLearning: ["System Design", "TypeScript", "Cloud", "Machine Learning"],
   lookingFor: "Full-time roles / Internships / Freelance",
   funFact: "I turn coffee into code ☕",
 } as const;
@@ -75,19 +76,19 @@ export const tushar = {
 
 <img src="https://img.shields.io/badge/LANGUAGES-0f172a?style=for-the-badge&labelColor=38BDF8&color=0f172a" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,html,css&theme=dark&perline=7" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,html,css&theme=dark&perline=7" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/FRONTEND-0f172a?style=for-the-badge&labelColor=38BDF8&color=0f172a" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,figma&theme=dark&perline=7" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux&theme=dark&perline=7" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/BACKEND-0f172a?style=for-the-badge&labelColor=38BDF8&color=0f172a" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,graphql&theme=dark&perline=7" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark&perline=7" />
 
 <br/><br/>
 
@@ -99,7 +100,7 @@ export const tushar = {
 
 <img src="https://img.shields.io/badge/TOOLS%20%26%20DEVOPS-0f172a?style=for-the-badge&labelColor=38BDF8&color=0f172a" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,vercel,postman,vscode&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=git,github,vercel,postman,vscode&theme=dark&perline=8" />
 
 </div>
 
